@@ -1,0 +1,1025 @@
+/* =========================================
+   1. GOOGLE FONTS & CSS VARIABLES
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
+
+:root {
+    --home-bg:#ffffff;
+    --brand:#ff6b00;
+    --header-bg:#000000;
+    --card-image-border:#dee2df;
+    --hero-bg:#000000;
+}
+
+
+/* =========================================
+   2. GLOBAL STYLES
+========================================= */
+
+body {
+    background:#050b1c;
+    font-family:'Poppins', sans-serif;
+    padding:0;
+    margin:0;
+}
+
+h1 {
+    color:#B8C5D9;
+    text-align:center;
+}
+
+
+/* =========================================
+   3. HEADER
+========================================= */
+
+header {
+    text-align:center;
+    display:block;
+    height:10%;
+    padding:15px 20px;
+    background:linear-gradient(
+        to bottom,
+        #128 0%,
+        #06132B 45%,
+        #020817 110%
+    );
+    box-shadow:0 5px 20px rgba(0, 102, 255, 0.12);
+    border-bottom:1px solid #1683ff;
+}
+
+
+/* =========================================
+   4. MENU & BRAND INFORMATION
+========================================= */
+
+.menu {
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+    padding:8px 17px;
+    margin:0;
+    border-bottom:2px solid #1683ff;
+    color:#fff;
+    position:relative;
+    background:linear-gradient(
+        120deg,
+        #FFFFFF,
+        #EAF4FF,
+        #BFDBFE
+    );
+}
+
+.menu img {
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.brand-info {
+    display:flex;
+    flex-direction:column;
+    margin-left:10px;
+    align-items:flex-start;
+}
+
+.brand-info strong {
+    color:#071A45;
+    font-size:18px;
+    font-weight:700;
+}
+
+.brand-info span {
+    color:#087BFF;
+}
+
+.brand-info p {
+    margin:2px 0 0;
+    color:#52647D;
+    font-size:11px;
+}
+
+.brand-info i {
+    font-size:4px;
+    color:#087BFF;
+    vertical-align:middle;
+}
+
+
+/* =========================================
+   5. MENU BUTTON
+========================================= */
+
+#menu-btn {
+    margin-left:auto;
+    background:transparent;
+    border:none;
+    color:#075BFF;
+    font-size:23px;
+    cursor:pointer;
+}
+
+
+/* =========================================
+   6. POPUP MENU
+========================================= */
+
+.popup-menu {
+    display:none;
+    position:absolute;
+    top:65px;
+    right:15px;
+    background:#fff;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+    z-index:1000;
+    min-width:150px;
+}
+
+.popup-menu.active {
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.popup-menu a {
+    text-decoration:none;
+    color:#075BFF;
+    font-weight:600;
+}
+
+#close-menu {
+    align-self:flex-end;
+    background:transparent;
+    border:none;
+    color:#075BFF;
+    font-size:20px;
+    cursor:pointer;
+}
+
+
+/* =========================================
+   7. MAIN BRAND / LOGO
+========================================= */
+
+.brand {
+    padding:20px;
+    gap:10px;
+}
+
+.brand img {
+    height:110px;
+    width:150px;
+    border-radius:50%;
+    border:2px solid #ffffff;
+    background:#ffffff;
+}
+
+.brand .name {
+    color:#1683ff;
+    font-size:30px;
+    font-weight:800;
+    letter-spacing:-1px;
+    width:100%;
+}
+
+.name span {
+    color:white;
+}
+
+
+/* =========================================
+   8. NAVIGATION BAR
+========================================= */
+
+.navbar {
+    display:flex;
+    padding:10px;
+    justify-content:center;
+}
+
+.navbar a {
+    color:#60A5FA;
+    font-size:15px;
+    font-weight:600;
+    text-decoration:none;
+    margin-left:10px;
+    align-items:center;
+    display:flex;
+    padding:10px;
+}
+
+.navbar a:hover {
+    color:#ffffff;
+}
+
+.navbar a.active {
+    padding:6px 12px;
+    background:linear-gradient(
+        135deg,
+        #1683FF,
+        #0047FF
+    );
+    color:#FFFFFF;
+    border:1px solid #38BDF8;
+    border-radius:15px;
+}
+
+.navbar a.active:hover {
+    background:linear-gradient(
+        135deg,
+        #38BDF8,
+        #087BFF
+    );
+}
+
+
+/* =========================================
+   9. HEADER CALL-TO-ACTION BUTTON
+========================================= */
+
+.cta-btn {
+    padding:12px;
+}
+
+.cta-btn a {
+    padding:12px 22px;
+    border-radius:8px;
+    font-weight:700;
+    text-decoration:none;
+    background:linear-gradient(
+        135deg,
+        #1683FF,
+        #0047FF
+    );
+    color:#FFFFFF;
+    border:none;
+}
+
+.cta-btn a:hover {
+    background:white;
+    color:#1683ff;
+}
+
+
+/* =========================================
+   10. HERO SECTION
+========================================= */
+
+.hero {
+    background:linear-gradient(
+        to left,
+        #020817 10%,
+        #128 30%,
+        #020817 110%
+    );
+    padding:16px;
+    border-radius:3px;
+    text-align:center;
+    color:#E2EFFF;
+    font-size:14px;
+    border-bottom:3px solid #1683ff;
+    
+}
+
+.hero-label {
+    text-transform:uppercase;
+    font-size:12px;
+    font-weight:600;
+    margin-bottom:17px;
+    letter-spacing:1.5px;
+    color:#60A5FA;
+}
+
+.hero h1 {
+    color:#ffffff;
+    font-weight:700;
+    font-size:28px;
+}
+
+.hero h1 span {
+    color:#38BDF8;
+}
+
+
+/* =========================================
+   11. HERO BUTTONS
+========================================= */
+
+.hero-btn {
+    text-align:center;
+    margin:20px auto 0;
+}
+
+.hero-btn .primary {
+    border-radius:8px;
+    padding:12px 22px;
+    text-decoration:none;
+    margin-right:12px;
+    background:linear-gradient(
+        135deg,
+        #087BFF,
+        #0047FF
+    );
+    color:#FFFFFF;
+    border:none;
+}
+
+.hero-btn .primary:hover {
+    background:transparent;
+    border-radius:8px;
+    padding:12px 22px;
+    text-decoration:none;
+    width:30%;
+    background:transparent;
+    color:#60A5FA;
+    border:2px solid #1683FF;
+}
+
+.hero-btn .book-design {
+    background:transparent;
+    border-radius:8px;
+    padding:12px 22px;
+    text-decoration:none;
+    width:30%;
+    background:transparent;
+    color:#60A5FA;
+    border:2px solid #1683FF;
+}
+
+.hero-btn .book-design:hover {
+    border-radius:8px;
+    padding:12px 22px;
+    text-decoration:none;
+    margin-right:12px;
+    background:linear-gradient(
+        135deg,
+        #020817,
+        #0866ff
+    );
+    color:#FFFFFF;
+    border:none;
+}
+
+
+/* =========================================
+   12. PROFILE IMAGE
+========================================= */
+
+.my-profile {
+    height:200px;
+    width:200px;
+    border-radius:50%;
+    margin:30px auto 0;
+    display:block;
+    box-shadow:0 0 25px #0866ff;
+    object-fit:cover;
+}
+
+
+/* =========================================
+   13. SELECTED WORKS / PORTFOLIO GALLERY
+========================================= */
+
+.recent-designs {
+    padding:70px 20px;
+    text-align:center;
+}
+
+.recent-designs h2 {
+    color:#ffffff;
+    font-size:34px;
+    text-align:center;
+    margin-bottom:12px;
+}
+
+.recent-designs p {
+    color:#B8C5D9;
+    text-align:center;
+    font-size:16px;
+}
+
+
+/* Gallery Grid */
+
+.card-grid {
+    display:grid;
+    grid-template-columns:repeat(3, minmax(0, 1fr));
+    gap:25px;
+    width:100%;
+}
+
+
+/* Gallery Cards */
+
+.card-image {
+    display:block;
+    overflow:hidden;
+    background:#0D1933;
+    border:1px solid #1D4ED8;
+    border-radius:16px;
+    padding:12px;
+}
+
+.card-image h3 {
+    color:#ffffff;
+}
+
+.card-image p {
+    color:#B8C5D9;
+}
+
+
+/* Gallery Images */
+
+.card-image img {
+    width:100%;
+    height:auto;
+    aspect-ratio:auto;
+    object-fit:contain;
+    display:block;
+    border-radius:10px;
+    transition:transform 0.4s ease;
+}
+
+.card-image img:hover {
+    transform:scale(1.40);
+    box-shadow:0 12px 30px rgba(8, 102, 255, 0.18);
+}
+
+
+/* View Design Button */
+
+.view-design {
+    display:inline-block;
+    background:#0866FF;
+    color:#ffffff;
+    padding:10px 20px;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:600;
+    margin-top:12px;
+    transition:0.3s ease;
+}
+
+.view-design:hover {
+    background:#003BCC;
+    transform:translateY(-2px);
+}
+
+
+/* =========================================
+   14. ABOUT SECTION
+========================================= */
+
+.about, .contact, .services, .mentorship {
+    padding:70px 7%;
+    background:#050B1C;
+}
+
+.about-heading, .contact-heading, .services-heading, .mentorship-heading {
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.section-tag, .mentorship-heading .section-tag {
+    color:#38BDF8;
+    font-size:13px;
+    letter-spacing:4px;
+    font-weight:700;
+}
+
+.about-heading h2, .contact-heading h2, .mentorship-heading h2, .developer h2 {
+    color:#fff;
+    font-size:38px;
+    text-align:center;
+    margin:15px 0 5px;
+}
+
+.about-heading h3, .contact-heading h3, .mentorship h3, .developer h3 {
+    color:#B8C5D9;
+    font-size:25px;
+    margin:0;
+}
+
+.about .about-label, .contact .contact-label {
+    color:#38BDF8;
+    font-size:15px;
+    letter-spacing:2px;
+    margin-top:20px;
+    line-height:1.8;
+    font-weight:600;
+    transform:uppercase;
+}
+
+
+/* About Content */
+
+.about-content, .contact-content {
+    max-width:850px;
+    margin:auto;
+}
+
+.about-content p, .contact-content p, .mentorship p {
+    color:#DCE5F3;
+    font-size:16px;
+    line-height:1.9;
+    margin-bottom:22px;
+}
+
+.about-content strong {
+    color:#38BDF8;
+    font-weight:700;
+}
+
+
+/* About Quote */
+
+.about-quote {
+    max-width:750px;
+    margin:45px auto 0;
+    padding:25px;
+    border-left:4px solid #0866ff;
+    background:#0D1933;
+    border-radius:8px;
+    color:#fff;
+    line-height:1.8;
+}
+
+.about-quote q {
+    display:block;
+    color:#B8C5D9;
+    font-size:16px;
+    margin-top:10px;
+}
+
+
+/* =========================================
+   15. CONTACT SECTION
+========================================= */
+
+.contact em {
+    font-weight:600;
+}
+
+.contact-links {
+    text-align:center;
+}
+
+.contact-links h2 {
+    color:#ffffff;
+    font-size:25px;
+}
+
+.contact-links p, .developer p {
+    color:#B8C5D9;
+    font-size:16px;
+}
+
+
+/* =========================================
+   16. SOCIAL MEDIA CONTACT BUTTONS
+========================================= */
+
+.wa-btn {
+    padding:17px 28px;
+    background:linear-gradient(135deg, #0866ff, #0645c5);;
+    color:#ffffff;
+    font-weight:500;
+    text-decoration:none;
+    border-radius:12px;
+    margin:0 auto;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    margin-bottom:12px;
+}
+
+.fb-btn {
+    padding:17px 28px;
+    background:linear-gradient(135deg, #0866ff, #0645c5);;
+    color:#ffffff;
+    font-weight:500;
+    text-decoration:none;
+    border-radius:12px;
+    margin:0 auto;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    margin-bottom:12px;
+}
+
+.gm-btn {
+    padding:17px 28px;
+    background:linear-gradient(135deg, #0866ff, #0645c5);;
+    color:#ffffff;
+    font-weight:500;
+    text-decoration:none;
+    border-radius:12px;
+    margin:0 auto;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    margin-bottom:12px;
+}
+
+.yt-btn {
+    padding:17px 28px;
+    background:linear-gradient(135deg, #0866ff, #0645c5);;
+    color:#ffffff;
+    font-weight:500;
+    text-decoration:none;
+    border-radius:12px;
+    margin:0 auto;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    margin-bottom:12px;
+}
+
+
+/* Social Media Icons */
+
+.wa-btn i:first-child, .fb-btn i:first-child, .gm-btn i:first-child, .yt-btn i:first-child {
+    font-size:37px;
+    color:#B8C5D9;
+    font-weight:500;
+}
+
+.wa-btn i:last-child, .fb-btn i:last-child, .gm-btn i:last-child, .yt-btn i:last-child {
+    font-size:26px;
+}
+
+
+/* Social Button Hover */
+
+.contact-links a:hover {
+    background:linear-gradient(to right, #128, #0866ff);
+}
+
+
+/* =========================================
+   17. BOOKING & BRAND FORMS
+========================================= */
+
+#bookingForm, #brandForm {
+    padding:12px;
+    margin:0 auto 20px;
+    text-align:center;
+    gap:12px;
+    width:90%;
+    max-width:500px;
+    border-radius:10px;
+}
+
+#bookingForm p, #brandForm p .recent-designs p {color:#ffffff;
+    text-align:center;
+}
+
+/* Form Labels */
+
+label {
+    color:white;
+    font-weight:700;
+    font-size:20px;
+    padding:10px;
+    width:100%;
+    display:block;
+}
+
+
+/* Form Inputs */
+
+input {
+    padding:20px;
+    border:2px solid #0866ff;
+    outline:none;
+    border-radius:20px;
+    background:#050b1c;
+    color:#ffffff;
+    display:block;
+    width:80%;
+}
+
+
+/* Select Fields */
+
+select {
+    background:#B8C5D9;
+    border:2px solid #0866ff;
+    color:#050b1c;
+    border-radius:20px;
+    padding:20px;
+    outline:none;
+    width:80%;
+}
+
+
+/* Text Areas */
+
+textarea {
+    padding:32px;
+    border-radius:8px;
+    background:#B8C5D9;
+    color:#050b1c;
+    outline:none;
+    border:1px solid #0866ff;
+    width:80%;
+}
+
+
+/* Form Buttons */
+
+button {
+    background:#0866ff;
+    padding:20px;
+    width:90%;
+    border:none;
+    color:#ffffff;
+    font-weight:700;
+    border-radius:20px;
+    margin:20px;
+}
+
+
+/* =========================================
+   18. SERVICES SECTION
+========================================= */
+
+.services h2, .developer h2 {
+    color:#B8C5D9;
+}
+
+.services {
+    color:#FFFFFF;
+}
+
+.service-card {
+    background:#0D1933;
+    padding:15px 30px;
+    border:1px solid #1D4ED8;
+    color:#000000;
+    border-radius:10px;
+    margin-bottom:18px;
+}
+
+.service-card h3 {
+    color:#38BDF8;
+}
+
+.service-card h4 {
+    color:#dee2df;
+}
+
+.service-card p {
+    color:#B8C5D9;
+}
+
+.service-card i {
+    color:#0866ff;
+}
+
+.service-btn {
+    padding:20px;
+}
+
+.book-btn {
+    background:#0866ff;
+    padding:12px;
+    border-radius:12px;
+    text-decoration:none;
+    color:#ffffff;
+    font-weight:600;
+}
+
+
+/* Services Footer */
+
+.services-footer {
+    color:#ffffff;
+    margin:12px;
+}
+
+.services-footer h3 {
+    color:#b8c5d9;
+}
+
+.start-btn {
+    background:#050b1c;
+    padding:12px;
+    border:1px solid #0866ff;
+    border-radius:12px;
+    text-decoration:none;
+    color:#B8C5D9;
+    text-align:center;
+}
+
+
+/* =========================================
+   19. MENTORSHIP SECTION
+========================================= */
+
+.mentorship h4, .service-card h4, .developer h4 {
+    color:#dee2df;
+}
+
+.mentorship li {
+    color:#ffffcc;
+}
+
+.mentorship i {
+    color:#0866ff;
+    margin:10px;
+}
+
+
+/* =========================================
+   20. DEVELOPER SECTION
+========================================= */
+
+.developer {
+    padding:15px 30px;
+}
+
+.developer img {
+    width:90%;
+    height:auto;
+    border-radius:20px;
+    margin:30px auto 20px;
+    box-shadow:0 0 2px #0866ff;
+}
+
+.developer h3 {
+    text-align:center;
+}
+
+.developer-name {
+    padding:10px;
+    border-radius:14px;
+    background:#089fff;
+    color:white;
+    font-weight:500;
+    font-size:14px;
+}
+
+.developer-name a, .developer-name strong {
+    color:#128;
+    font-weight:700;
+    font-size:16px;
+    text-decoration:none;
+}
+
+
+/* =========================================
+   21. DEVELOPER CONNECT & JOIN LINKS
+========================================= */
+
+.join-link {
+    padding:15px;
+}
+
+.connect-link {
+    padding:15px;
+}
+
+.connect-link a {
+    border-radius:8px;
+    padding:12px 22px;
+    text-decoration:none;
+    width:80%;
+    background:linear-gradient(
+        135deg,
+        #087BFF,
+        #0047FF
+    );
+    color:#FFFFFF;
+    border:none;
+}
+
+.connect-link a:hover {
+    background:transparent;
+    border-radius:8px;
+    padding:12px 22px;
+    text-decoration:none;
+    background:transparent;
+    color:#60A5FA;
+    border:2px solid #1683FF;
+}
+
+.join-link a {
+    background:transparent;
+    border-radius:8px;
+    padding:12px 22px;
+    text-decoration:none;
+    width:80%;
+    background:transparent;
+    color:#60A5FA;
+    border:2px solid #1683FF;
+}
+
+.join-link a:hover {
+    border-radius:8px;
+    padding:12px 22px;
+    text-decoration:none;
+    margin-right:12px;
+    background:linear-gradient(
+        135deg,
+        #020817,
+        #0866ff
+    );
+    color:#FFFFFF;
+    border:none;
+}
+
+
+/* =========================================
+   22. FOOTER
+========================================= */
+
+footer {
+    border-top:1px solid #0866ff;
+    padding:20px;
+    color:#B8C5D9;
+    text-align:center;
+}
+
+footer p {
+    padding:10px;
+}
+
+
+/* =========================================
+   23. FOOTER NAVIGATION
+========================================= */
+
+.footer-nav {
+    display:grid;
+    gap:10px;
+    margin:8px;
+    padding:14px;
+    text-align:center;
+}
+
+.footer-nav a {
+    color:white;
+    text-decoration:none;
+    border-bottom:1px solid #0D1933;
+    padding:10px;
+}
+
+
+/* =========================================
+   24. BOOKING PAGE BRAND TEXT
+========================================= */
+
+.book-brand p {
+    color:#ffffff;
+    text-align:center;
+}
+
+/* My Graphic Design Journey */
+
+.my-journey h2 {font-size: 34px;
+    text-align: center;
+    font-weight: 700;
+    color:#B8C5D9;
+}
+
+.my-journey p {font-size: 18px;
+    color:#ffffff;
+    padding:10px;
+}
+
+.my-journey .section-tag {font-size:18px;
+    font-weight:600;
+    transform: uppercase ;
+    letter-spacing:3px;
+    color:#60A5FA;
+    text-align: center;
+    padding:10px;
+}
+
+
+
+
+/* =========================================
+   25. RESPONSIVE DESIGN
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+    .recent-designs .card-grid {
+        display:grid !important;
+        grid-template-columns:repeat(2, minmax(0, 1fr)) !important;
+        gap:12px;
+    }
+
+}
